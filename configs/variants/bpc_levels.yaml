@@ -1,0 +1,15 @@
+variants:
+  - name: b7
+    bits_per_channel: 7
+  - name: b6
+    bits_per_channel: 6
+  - name: b5
+    bits_per_channel: 5
+  - name: b4
+    bits_per_channel: 4
+  - name: b3
+    bits_per_channel: 3
+  - name: b2
+    bits_per_channel: 2
+  - name: b1
+    bits_per_channel: 1

@@ -1,0 +1,10 @@
+study_name: pilot50
+subset_file: data/interim/subsets/val50.txt
+dataset_root: datasets/coco50
+labels_dir: data/interim/labels_yolo/val2017
+results_root: results/pilot50
+model: yolov8n.pt
+imgsz: 640
+batch: 1
+workers: 0
+device: mps

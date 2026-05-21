@@ -1,0 +1,15 @@
+variants:
+  - name: q94
+    quality: 94
+  - name: q88
+    quality: 88
+  - name: q75
+    quality: 75
+  - name: q50
+    quality: 50
+  - name: q25
+    quality: 25
+  - name: q13
+    quality: 13
+  - name: q6
+    quality: 6

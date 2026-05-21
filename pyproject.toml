@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "yolo-quantization-study"
+version = "0.1.0"
+description = "Reproducible pipeline for task-aware JPEG vs bit-depth experiments with YOLOv8."
+requires-python = ">=3.10"
+
+[tool.setuptools]
+packages = []

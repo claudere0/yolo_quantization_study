@@ -1,0 +1,5 @@
+dataset_name: coco5k
+subset_file: data/interim/subsets/val5k.txt
+source_images: data/raw/coco/images/val2017
+source_labels: data/interim/labels_yolo/val2017
+output_root: datasets/coco5k

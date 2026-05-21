@@ -1,0 +1,10 @@
+study_name: study5k
+subset_file: data/interim/subsets/val5k.txt
+dataset_root: datasets/coco5k
+labels_dir: data/interim/labels_yolo/val2017
+results_root: results/study5k
+model: yolov8n.pt
+imgsz: 640
+batch: 1
+workers: 0
+device: mps
